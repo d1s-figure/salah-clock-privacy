@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Salah Clock</title>
+    <style>
+      :root {
+        color-scheme: dark light;
+        --bg: #071312;
+        --surface: #0c1d1b;
+        --elevated: #122926;
+        --border: rgba(212, 177, 106, 0.24);
+        --text: #f5f1e8;
+        --text-secondary: #c4d4cd;
+        --text-muted: #9cb3aa;
+        --gold: #d4b16a;
+        --teal: #5bb3a3;
+        --badge-bg: rgba(91, 179, 163, 0.14);
+        --badge-border: rgba(91, 179, 163, 0.35);
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f5f1e8;
+          --surface: #fffdf9;
+          --elevated: #eee8db;
+          --border: rgba(16, 36, 33, 0.14);
+          --text: #102421;
+          --text-secondary: #243e39;
+          --text-muted: #415d58;
+          --gold: #7d5a16;
+          --teal: #176659;
+          --badge-bg: #e3f3ef;
+          --badge-border: rgba(15, 82, 70, 0.28);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+        padding: 32px 16px 64px;
+      }
+
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        display: grid;
+        gap: 20px;
+      }
+
+      header.hero {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 28px 24px;
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(1.75rem, 4vw, 2.3rem);
+        line-height: 1.18;
+      }
+
+      .meta {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--text-muted);
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 16px;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: var(--badge-bg);
+        border: 1px solid var(--badge-border);
+        color: var(--teal);
+      }
+
+      section.card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 24px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.28rem;
+        color: var(--text);
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--text-secondary);
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        display: grid;
+        gap: 10px;
+        color: var(--text-secondary);
+      }
+
+      li strong {
+        color: var(--text);
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.88em;
+        background: var(--elevated);
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+
+      a {
+        color: var(--teal);
+        text-underline-offset: 3px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 8px;
+        font-size: 0.92rem;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+
+      th {
+        color: var(--text);
+        font-weight: 600;
+        background: var(--elevated);
+      }
+
+      td {
+        color: var(--text-secondary);
+      }
+
+      footer {
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.86rem;
+        padding-top: 8px;
+      }
+
+      @media (max-width: 600px) {
+        header.hero,
+        section.card {
+          padding: 20px 18px;
+        }
+
+        table,
+        thead,
+        tbody,
+        th,
+        td,
+        tr {
+          display: block;
+        }
+
+        thead {
+          display: none;
+        }
+
+        tr {
+          margin-bottom: 12px;
+          border: 1px solid var(--border);
+          border-radius: 10px;
+          overflow: hidden;
+        }
+
+        td {
+          border-bottom: 1px solid var(--border);
+        }
+
+        td:last-child {
+          border-bottom: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>Salah Clock</h1>
+        <p class="meta">
+          Package: <code>com.gulshan.salahclock</code> &middot; Effective Date: December 17, 2026
+        </p>
+        <div class="pill-row">
+          <span class="pill">No Ads</span>
+          <span class="pill">No Analytics or Trackers</span>
+          <span class="pill">No Accounts</span>
+          <span class="pill">Local-First Storage</span>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          Salah Clock is built to be a calm, privacy-conscious prayer times and Qibla companion. The
+          app requires <strong>no account creation</strong>, displays <strong>no advertisements</strong>,
+          and includes <strong>no analytics, crash-reporting SDKs, or behavioral trackers</strong>.
+        </p>
+        <p>
+          The developer does not operate backend servers to collect, store, profile, or sell your
+          personal data. Your settings, saved cities, notification schedules, and cached prayer
+          timetables remain stored locally on your device.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Device Permissions Used</h2>
+        <p>
+          Salah Clock requests only the minimum Android permissions needed for its core features. All
+          sensitive permissions are optional and requested only when you choose to use the feature
+          that depends on them:
+        </p>
+        <ul>
+          <li>
+            <strong>Internet (<code>INTERNET</code>):</strong> Used to retrieve daily and monthly
+            prayer schedules from the AlAdhan API and to look up cities or place names when you
+            search or tap "Use my location".
+          </li>
+          <li>
+            <strong>Approximate &amp; Precise Location (<code>ACCESS_COARSE_LOCATION</code>,
+            <code>ACCESS_FINE_LOCATION</code>):</strong> Optional. Never requested automatically on
+            startup. Requested only when you explicitly tap <em>Use my location</em> to determine
+            your latitude and longitude for prayer time calculation, Qibla bearing, and optional
+            city-name lookup. You may instead select a city via text search or use the built-in
+            default location without granting location permission.
+          </li>
+          <li>
+            <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional (Android 13+).
+            Requested only when you turn on <em>Prayer Reminders</em> in Settings so the app can show
+            local prayer notifications.
+          </li>
+          <li>
+            <strong>Exact Alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> Optional (Android
+            12+). Allows scheduled prayer notifications to fire at the exact prayer minute even when
+            the device is idle. If denied, reminders fall back to approximate system scheduling.
+          </li>
+          <li>
+            <strong>Boot Recovery &amp; Wake Lock (<code>RECEIVE_BOOT_COMPLETED</code>,
+            <code>WAKE_LOCK</code>):</strong> Used solely on-device by the Android local
+            notification scheduler to restore your upcoming saved prayer reminders after a device
+            reboot, app update, or timezone/clock change.
+          </li>
+          <li>
+            <strong>Compass / Magnetometer Sensor (On-Device):</strong> Used strictly on-device when
+            you grant sensor access on the Qibla screen to align the live compass dial. Sensor
+            readings are never recorded or transmitted off your device.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Third-Party Services &amp; What Is Sent</h2>
+        <p>
+          Because prayer times and city lookups require astronomical tables and geographic indexes,
+          Salah Clock connects directly over HTTPS to the following public services only when
+          needed:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>When Called</th>
+              <th>Data Sent Over HTTPS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>AlAdhan Prayer Times API</strong><br />
+                (<code>api.aladhan.com</code> and fallback mirrors
+                <code>aladhan.api.islamic.network</code>, <code>aladhan.api.alislam.ru</code>)
+              </td>
+              <td>When loading or refreshing daily/monthly prayer timetables for your selected city</td>
+              <td>
+                Selected latitude &amp; longitude, target date/month, Asr juristic school, and
+                selected calculation method parameters (calculation method, Shafaq, high-latitude
+                rule, and Hijri day adjustment). No personal identifiers are sent.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Open-Meteo Geocoding API</strong><br />
+                (<code>geocoding-api.open-meteo.com</code>)
+              </td>
+              <td>Only when you type a city or town query into the location search box (and not already cached locally)</td>
+              <td>
+                Your typed city search text (plus fixed parameters <code>count=20</code>,
+                <code>language=en</code>, <code>format=json</code>).
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong>OpenStreetMap Nominatim</strong><br />
+                (<code>nominatim.openstreetmap.org</code>)
+              </td>
+              <td>Only when you tap <em>Use my location</em> to resolve GPS coordinates into a readable city label (and not already cached locally)</td>
+              <td>
+                Coordinates rounded to 5 decimal places (<code>lat</code>, <code>lon</code>) for
+                reverse geocoding. If unavailable or offline, coordinates stay local without a
+                network lookup.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="margin-top: 12px;">
+          Note: Like all standard HTTPS requests on the internet, the third-party API providers above
+          receive your device's IP address and standard HTTP headers as part of normal network
+          routing. Please consult the respective privacy policies of
+          <a href="https://aladhan.com/prayer-times-api" target="_blank" rel="noopener noreferrer">AlAdhan</a>,
+          <a href="https://open-meteo.com/en/docs/geocoding-api" target="_blank" rel="noopener noreferrer">Open-Meteo</a>,
+          and
+          <a href="https://operations.osmfoundation.org/policies/nominatim/" target="_blank" rel="noopener noreferrer">OpenStreetMap Nominatim</a>
+          for their server handling practices.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Data Stored Locally On Your Device</h2>
+        <p>All app state and offline caches remain strictly on your device:</p>
+        <ul>
+          <li>
+            <strong>Preferences &amp; Saved Cities (Web Storage &amp; Android SharedPreferences):</strong>
+            Your chosen location, saved/favorite cities (up to 20–30 entries), calculation method,
+            juristic Asr school, theme preference, 12h/24h format, per-prayer minute offsets,
+            compass consent state, and reminder configuration.
+          </li>
+          <li>
+            <strong>Offline Timetable &amp; Geocoding Cache (IndexedDB):</strong> Cached daily
+            schedules (up to 120 entries), monthly schedules (up to 24 entries), and city search
+            results (up to 80 entries, cached up to 7 days) so the app works reliably offline.
+          </li>
+          <li>
+            <strong>Scheduled Reminder Snapshot (Android SharedPreferences):</strong> Upcoming
+            prayer notification times stored locally so alarms survive device restarts without
+            requiring internet access.
+          </li>
+          <li>
+            <strong>Qibla &amp; Exports:</strong> Qibla bearing/distance and CSV/ICS calendar exports
+            are computed 100% locally on your device.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Ads, Analytics &amp; Children's Privacy</h2>
+        <p>
+          Salah Clock contains <strong>zero advertisements</strong>, <strong>zero third-party
+          analytics</strong>, and <strong>zero tracking cookies or advertising IDs</strong>. Because
+          no personal accounts or user profiles are created or collected by the developer, no
+          personal data from children or adults is harvested or shared.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Your Controls &amp; Data Deletion</h2>
+        <p>
+          You have complete control over your local app data at any time inside
+          <strong>Settings &rarr; Data &amp; Privacy</strong>:
+        </p>
+        <ul>
+          <li>
+            <strong>Clear cache:</strong> Immediately deletes all cached daily schedules, monthly
+            schedules, and geocoding lookups from your device.
+          </li>
+          <li>
+            <strong>Reset all:</strong> Deletes all cached schedules, saved cities, preferences, and
+            compass consent, returning the app to a fresh state.
+          </li>
+          <li>
+            <strong>Revoke permissions or uninstall:</strong> You can revoke Location, Notification,
+            or Exact Alarm permissions anytime in Android System Settings, or uninstall Salah Clock
+            to permanently remove all locally stored app data.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Changes &amp; Contact</h2>
+        <p>
+          If this privacy policy is updated in the future, the revised version and updated effective
+          date will be published on this page.
+        </p>
+        <p>
+          If you have any questions about Salah Clock or this privacy policy, please contact:<br />
+          <strong>Email:</strong> <a href="mailto:gulshannabi48@gmail.com">gulshannabi48@gmail.com</a>
+        </p>
+      </section>
+
+      <footer>
+        Salah Clock (<code>com.gulshan.salahclock</code>) &middot; Privacy-Conscious Prayer Times &amp; Qibla
+      </footer>
+    </main>
+  </body>
+</html>
